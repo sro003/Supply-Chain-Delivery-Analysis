@@ -5,7 +5,7 @@ End-to-end analytics project investigating why e-commerce orders arrive late and
 Which regions, sellers and product characteristics are associated with delivery delays, and how much do shipping costs vary across them?
 
 ## Data
-E-commerce orders (Sept 2016 – Sept 2018), ~127K orders across customers, orders, items, payments and products.
+E-commerce orders (Sept 2016 – Sept 2018), ~127K orders across customers, orders, items, payments and products. Delivery timestamps are only available in the train split (~89K orders), so delivery-delay analysis uses that subset; the test split is used for non-delivery analyses.
 Source: Kaggle, "Ecommerce Order & Supply Chain Dataset".
 License: CC BY-NC-SA 4.0. Raw data is not included in this repository.
 
