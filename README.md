@@ -20,7 +20,7 @@ Python · SQL · Snowflake · dbt · Airflow · Power BI
 ## Status
 - [x] Repository setup
 - [x] Data exploration (SQL)
-## Key findings so far
+### Key findings so far
 - **6.41%** of delivered orders arrived after the estimated date.
 - Average delivery time: **12.4 days** from purchase.
 - The 5 states with the highest share of late orders are all in the
